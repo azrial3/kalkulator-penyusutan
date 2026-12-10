@@ -99,6 +99,7 @@
     button{transition:none}
   }
   p{text-align:justify;text-justify:inter-word}
+  input::placeholder{color:var(--muted);opacity:.75}
 </style>
 </head>
 <body>
@@ -137,17 +138,17 @@
 
         <label for="harga">Harga perolehan (Rp)</label>
         <input id="harga" name="harga" type="text" data-separator="ribuan"
-               inputmode="numeric" autocomplete="off" value="100.000.000" required>
+               inputmode="numeric" autocomplete="off" placeholder="100.000.000" required>
         <p class="field-error" id="harga-error" hidden></p>
 
         <label for="residu">Nilai residu (Rp)</label>
         <input id="residu" name="residu" type="text" data-separator="ribuan"
-               inputmode="numeric" autocomplete="off" value="10.000.000" required>
+               inputmode="numeric" autocomplete="off" placeholder="10.000.000" required>
         <p class="field-error" id="residu-error" hidden></p>
 
         <label for="umur">Umur manfaat (tahun)</label>
         <input id="umur" name="umur" type="number" min="1" max="100" step="1"
-               inputmode="numeric" value="5" required>
+               inputmode="numeric" placeholder="5" required>
         <p class="field-error" id="umur-error" hidden></p>
 
         <label for="metode">Metode penyusutan</label>
@@ -176,7 +177,7 @@
 
         <label for="tahun">Tahun mulai</label>
         <input id="tahun" name="tahun" type="number" min="1900" max="2200" step="1"
-               inputmode="numeric" value="2026" required>
+               inputmode="numeric" placeholder="2026" required>
         <p class="field-error" id="tahun-error" hidden></p>
 
         <button class="primary" id="hitung" type="submit" disabled>Memuat...</button>
