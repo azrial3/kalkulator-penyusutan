@@ -119,6 +119,10 @@ Harga perolehan Rp100.000.000, nilai residu Rp10.000.000, umur manfaat
 
 Total beban penyusutan Rp90.000.000 dan nilai buku akhir Rp10.000.000.
 
+## Keamanan
+
+Semua perhitungan berjalan di browser pengguna, data yang dimasukkan tidak dikirim ke server mana pun. Laman ini juga memakai kebijakan keamanan konten yang membatasi sumber skrip dan berkas yang boleh dimuat.
+
 ## Lisensi
 
 MIT. Lihat berkas [LICENSE](LICENSE).
